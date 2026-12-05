@@ -1,0 +1,22 @@
+slug: wasail-al-shia
+source_id: 10384
+source_key: "10384-ar-vasael-al-shia"
+title:
+  original: "وسائل الشيعه الي تحصيل مسائل الشريعه"
+  en: "Wasail al-Shia"
+  title_variants:
+    - "وسائل الشیعه الی تحصیل مسائل الشریعه"
+author:
+  original: "محمد بن حسن حر عاملی"
+language: "ar"
+volume_count: 31
+license: free-publication (as declared by the collection; verify per volume before redistribution)
+status: raw-source
+outputs:
+  web: planned   # Astro static site from content/
+  pdf: planned   # context-lmtx, printable
+  translations: planned  # top-10 world languages, glossary-aligned
+provenance:
+  downloaded_via: ghbook_downloader.py (original URL not recorded)
+  archived_at: 2026-12-05
+  source_files_kept_verbatim: true
