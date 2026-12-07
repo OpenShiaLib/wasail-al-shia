@@ -82,15 +82,25 @@
    "file": "parts/003.json",
    "part": 3,
    "volume": 4,
-   "chapters": 21,
-   "blocks": 17461,
-   "bytes": 5038377,
+   "chapters": 9,
+   "blocks": 8215,
+   "bytes": 2436383,
    "first": "ch-085",
-   "last": "ch-105"
+   "last": "ch-093"
   },
   {
    "file": "parts/004.json",
    "part": 4,
+   "volume": 5,
+   "chapters": 12,
+   "blocks": 9246,
+   "bytes": 2602142,
+   "first": "ch-094",
+   "last": "ch-105"
+  },
+  {
+   "file": "parts/005.json",
+   "part": 5,
    "volume": 6,
    "chapters": 14,
    "blocks": 8759,
@@ -99,8 +109,8 @@
    "last": "ch-119"
   },
   {
-   "file": "parts/005.json",
-   "part": 5,
+   "file": "parts/006.json",
+   "part": 6,
    "volume": 7,
    "chapters": 11,
    "blocks": 8932,
@@ -109,8 +119,8 @@
    "last": "ch-130"
   },
   {
-   "file": "parts/006.json",
-   "part": 6,
+   "file": "parts/007.json",
+   "part": 7,
    "volume": 8,
    "chapters": 14,
    "blocks": 9170,
@@ -119,8 +129,8 @@
    "last": "ch-144"
   },
   {
-   "file": "parts/007.json",
-   "part": 7,
+   "file": "parts/008.json",
+   "part": 8,
    "volume": 9,
    "chapters": 15,
    "blocks": 9197,
@@ -129,8 +139,8 @@
    "last": "ch-159"
   },
   {
-   "file": "parts/008.json",
-   "part": 8,
+   "file": "parts/009.json",
+   "part": 9,
    "volume": 10,
    "chapters": 24,
    "blocks": 9600,
@@ -139,18 +149,18 @@
    "last": "ch-183"
   },
   {
-   "file": "parts/009.json",
-   "part": 9,
+   "file": "parts/010.json",
+   "part": 10,
    "volume": 11,
    "chapters": 10,
    "blocks": 9148,
-   "bytes": 2598888,
+   "bytes": 2598889,
    "first": "ch-184",
    "last": "ch-193"
   },
   {
-   "file": "parts/010.json",
-   "part": 10,
+   "file": "parts/011.json",
+   "part": 11,
    "volume": 12,
    "chapters": 7,
    "blocks": 9905,
@@ -159,8 +169,8 @@
    "last": "ch-200"
   },
   {
-   "file": "parts/011.json",
-   "part": 11,
+   "file": "parts/012.json",
+   "part": 12,
    "volume": 13,
    "chapters": 13,
    "blocks": 9574,
@@ -169,8 +179,8 @@
    "last": "ch-213"
   },
   {
-   "file": "parts/012.json",
-   "part": 12,
+   "file": "parts/013.json",
+   "part": 13,
    "volume": 14,
    "chapters": 12,
    "blocks": 10107,
@@ -179,38 +189,68 @@
    "last": "ch-225"
   },
   {
-   "file": "parts/013.json",
-   "part": 13,
-   "volume": 15,
-   "chapters": 14,
-   "blocks": 11737,
-   "bytes": 3634555,
-   "first": "ch-226",
-   "last": "ch-239"
-  },
-  {
    "file": "parts/014.json",
    "part": 14,
-   "volume": 17,
-   "chapters": 75,
-   "blocks": 15598,
-   "bytes": 4360255,
-   "first": "ch-240",
-   "last": "ch-314"
+   "volume": 15,
+   "chapters": 6,
+   "blocks": 5657,
+   "bytes": 1795277,
+   "first": "ch-226",
+   "last": "ch-231"
   },
   {
    "file": "parts/015.json",
    "part": 15,
-   "volume": 19,
-   "chapters": 239,
-   "blocks": 16926,
-   "bytes": 4865247,
-   "first": "ch-315",
-   "last": "ch-553"
+   "volume": 16,
+   "chapters": 8,
+   "blocks": 6080,
+   "bytes": 1839427,
+   "first": "ch-232",
+   "last": "ch-239"
   },
   {
    "file": "parts/016.json",
    "part": 16,
+   "volume": 17,
+   "chapters": 8,
+   "blocks": 7892,
+   "bytes": 2223217,
+   "first": "ch-240",
+   "last": "ch-247"
+  },
+  {
+   "file": "parts/017.json",
+   "part": 17,
+   "volume": 18,
+   "chapters": 67,
+   "blocks": 7706,
+   "bytes": 2137187,
+   "first": "ch-248",
+   "last": "ch-314"
+  },
+  {
+   "file": "parts/018.json",
+   "part": 18,
+   "volume": 19,
+   "chapters": 227,
+   "blocks": 7056,
+   "bytes": 2064770,
+   "first": "ch-315",
+   "last": "ch-541"
+  },
+  {
+   "file": "parts/019.json",
+   "part": 19,
+   "volume": 20,
+   "chapters": 12,
+   "blocks": 9870,
+   "bytes": 2800626,
+   "first": "ch-542",
+   "last": "ch-553"
+  },
+  {
+   "file": "parts/020.json",
+   "part": 20,
    "volume": 21,
    "chapters": 11,
    "blocks": 10313,
@@ -219,48 +259,88 @@
    "last": "ch-564"
   },
   {
-   "file": "parts/017.json",
-   "part": 17,
+   "file": "parts/021.json",
+   "part": 21,
    "volume": 22,
-   "chapters": 214,
-   "blocks": 14530,
-   "bytes": 4101186,
+   "chapters": 56,
+   "blocks": 7792,
+   "bytes": 2273522,
    "first": "ch-565",
+   "last": "ch-620"
+  },
+  {
+   "file": "parts/022.json",
+   "part": 22,
+   "volume": 23,
+   "chapters": 158,
+   "blocks": 6738,
+   "bytes": 1827813,
+   "first": "ch-621",
    "last": "ch-778"
   },
   {
-   "file": "parts/018.json",
-   "part": 18,
+   "file": "parts/023.json",
+   "part": 23,
    "volume": 24,
-   "chapters": 71,
-   "blocks": 16814,
-   "bytes": 4364660,
+   "chapters": 8,
+   "blocks": 7799,
+   "bytes": 2054670,
    "first": "ch-779",
+   "last": "ch-786"
+  },
+  {
+   "file": "parts/024.json",
+   "part": 24,
+   "volume": 25,
+   "chapters": 63,
+   "blocks": 9015,
+   "bytes": 2310139,
+   "first": "ch-787",
    "last": "ch-849"
   },
   {
-   "file": "parts/019.json",
-   "part": 19,
+   "file": "parts/025.json",
+   "part": 25,
    "volume": 26,
-   "chapters": 77,
-   "blocks": 12118,
-   "bytes": 3504040,
+   "chapters": 16,
+   "blocks": 5414,
+   "bytes": 1516980,
    "first": "ch-850",
+   "last": "ch-865"
+  },
+  {
+   "file": "parts/026.json",
+   "part": 26,
+   "volume": 27,
+   "chapters": 61,
+   "blocks": 6704,
+   "bytes": 1987209,
+   "first": "ch-866",
    "last": "ch-926"
   },
   {
-   "file": "parts/020.json",
-   "part": 20,
+   "file": "parts/027.json",
+   "part": 27,
    "volume": 28,
-   "chapters": 30,
-   "blocks": 13887,
-   "bytes": 3733498,
+   "chapters": 16,
+   "blocks": 6758,
+   "bytes": 1795438,
    "first": "ch-927",
+   "last": "ch-942"
+  },
+  {
+   "file": "parts/028.json",
+   "part": 28,
+   "volume": 29,
+   "chapters": 14,
+   "blocks": 7129,
+   "bytes": 1938209,
+   "first": "ch-943",
    "last": "ch-956"
   },
   {
-   "file": "parts/021.json",
-   "part": 21,
+   "file": "parts/029.json",
+   "part": 29,
    "volume": 30,
    "chapters": 71,
    "blocks": 9676,
