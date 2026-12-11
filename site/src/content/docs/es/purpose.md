@@ -10,5 +10,5 @@ Este texto se publica únicamente como referencia de investigación, sin juicio 
 
 > **Este idioma aún no está traducido.**
 >
-> [Leer el texto original](/ar/purpose)
+> [Leer el texto original](../ar/purpose)
 

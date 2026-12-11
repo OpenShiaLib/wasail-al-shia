@@ -10,5 +10,5 @@ hero:
 
 > **This language is not translated yet.**
 >
-> [Read the original text](/ar/)
+> [Read the original text](../ar/)
 
