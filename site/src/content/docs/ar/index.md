@@ -6,11 +6,8 @@ hero:
   title: "تفصیل وسائل الشیعه الی تحصیل مسائل الشریعه المجلد1"
   tagline: "1027 فصلاً · 14705 صفحة طباعية · 90113 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/wasail-al-shia/releases/latest/download/wasail-al-shia-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/wasail-al-shia/releases/latest/download/wasail-al-shia-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/wasail-al-shia/releases/latest/download/wasail-al-shia-ar-volumes.zip
       icon: download
 ---
 

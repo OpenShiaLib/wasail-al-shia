@@ -7,5 +7,6 @@
   ],
   "source_language": "ar",
   "author": "محمد بن حسن حر عاملی",
-  "volumes": 31
+  "volumes": 31,
+  "exports": "volumes"
 }
