@@ -5,10 +5,10 @@
 | metric | value |
 |---|---|
 | chapters | 1123 |
-| blocks | 238749 |
-| source → extracted chars | 25,819,076 → 25,820,982 (0.0% lost) |
+| blocks | 125497 |
+| source → extracted chars | 21,879,847 → 21,880,409 (0.0% lost) |
 | print page markers | 14809 |
-| footnote refs / bodies | 90010 / 87100 |
+| footnote refs / bodies | 90116 / 90109 |
 
 ## Blocking (0)
 
@@ -36,10 +36,10 @@
 - duplicate chapter title x3: [تتمة کتاب الصلاة]
 - duplicate chapter title x3: تَفْصِیلُ الْأَبْوَابِ
 - duplicate chapter title x3: [تتمة کتاب الحج]
-- 418 paragraph(s) shorter than 12 chars — check for fragments
+- 1192 paragraph(s) shorter than 12 chars — check for fragments
 - 89 chapter(s) with <=2 blocks
 - back-matter chapter(s), decide keep/mark: فهرست الکتاب إجمالا; تعريف مرکز; تعريف مرکز
-- 2298 footnote reference(s) with no body (first: ch-009: ['2'])
+- 6 footnote reference(s) with no body (first: ch-1027: ['3'])
 
 ---
 Publish only when **Blocking = 0** (`tools/pipeline.py publish`).
